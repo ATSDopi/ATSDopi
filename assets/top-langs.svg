@@ -37,30 +37,30 @@
   <rect width="460" height="195" rx="12" fill="#161b22" stroke="url(#gradHeader)" stroke-opacity="0.35" stroke-width="1.2"/>
   <text x="20" y="32" font-size="16" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#a333d8" text-anchor="start" opacity="1" letter-spacing="0.4">Most Used Languages</text>
   <rect x="20" y="40" width="200" height="2" rx="1" fill="url(#gradHeader)" opacity="0.6"/>
-  <path d="M112.00 72.00 A54 54 0 0 1 132.02 176.15 L124.60 157.58 A34 34 0 0 0 112.00 92.00 Z" fill="#3178c6" stroke="#161b22" stroke-width="1.5"/>
-  <path d="M132.02 176.15 A54 54 0 0 1 62.04 146.49 L80.54 138.90 A34 34 0 0 0 124.60 157.58 Z" fill="#3572A5" stroke="#161b22" stroke-width="1.5"/>
-  <path d="M62.04 146.49 A54 54 0 0 1 73.41 88.22 L87.71 102.21 A34 34 0 0 0 80.54 138.90 Z" fill="#dea584" stroke="#161b22" stroke-width="1.5"/>
-  <path d="M73.41 88.22 A54 54 0 0 1 90.98 76.26 L98.77 94.68 A34 34 0 0 0 87.71 102.21 Z" fill="#e34c26" stroke="#161b22" stroke-width="1.5"/>
-  <path d="M90.98 76.26 A54 54 0 0 1 100.69 73.20 L104.88 92.75 A34 34 0 0 0 98.77 94.68 Z" fill="#563d7c" stroke="#161b22" stroke-width="1.5"/>
-  <path d="M100.69 73.20 A54 54 0 0 1 105.84 72.35 L108.12 92.22 A34 34 0 0 0 104.88 92.75 Z" fill="#7287fd" stroke="#161b22" stroke-width="1.5"/>
-  <path d="M105.84 72.35 A54 54 0 0 1 112.00 72.00 L112.00 92.00 A34 34 0 0 0 108.12 92.22 Z" fill="#7287fd" stroke="#161b22" stroke-width="1.5"/>
+  <path d="M112.00 72.00 A54 54 0 0 1 132.81 175.83 L125.10 157.37 A34 34 0 0 0 112.00 92.00 Z" fill="#3178c6" stroke="#161b22" stroke-width="1.5"/>
+  <path d="M132.81 175.83 A54 54 0 0 1 62.56 147.73 L80.87 139.68 A34 34 0 0 0 125.10 157.37 Z" fill="#3572A5" stroke="#161b22" stroke-width="1.5"/>
+  <path d="M62.56 147.73 A54 54 0 0 1 72.25 89.45 L86.97 102.99 A34 34 0 0 0 80.87 139.68 Z" fill="#dea584" stroke="#161b22" stroke-width="1.5"/>
+  <path d="M72.25 89.45 A54 54 0 0 1 89.31 77.00 L97.72 95.15 A34 34 0 0 0 86.97 102.99 Z" fill="#e34c26" stroke="#161b22" stroke-width="1.5"/>
+  <path d="M89.31 77.00 A54 54 0 0 1 100.75 73.18 L104.92 92.75 A34 34 0 0 0 97.72 95.15 Z" fill="#563d7c" stroke="#161b22" stroke-width="1.5"/>
+  <path d="M100.75 73.18 A54 54 0 0 1 105.88 72.35 L108.15 92.22 A34 34 0 0 0 104.92 92.75 Z" fill="#7287fd" stroke="#161b22" stroke-width="1.5"/>
+  <path d="M105.88 72.35 A54 54 0 0 1 112.00 72.00 L112.00 92.00 A34 34 0 0 0 108.15 92.22 Z" fill="#7287fd" stroke="#161b22" stroke-width="1.5"/>
   <text x="112" y="124" font-size="20" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#c9d1d9" text-anchor="middle" opacity="1">44%</text>
   <text x="112" y="141" font-size="10" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="normal" fill="#8b949e" text-anchor="middle" opacity="1">TypeScript</text>
   <circle cx="201" cy="66" r="5" fill="#3178c6"/>
   <text x="213" y="70" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="normal" fill="#c9d1d9" text-anchor="start" opacity="1">TypeScript</text>
-  <text x="436" y="70" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">44.0%</text>
+  <text x="436" y="70" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">43.7%</text>
   <circle cx="201" cy="84" r="5" fill="#3572A5"/>
   <text x="213" y="88" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="normal" fill="#c9d1d9" text-anchor="start" opacity="1">Python</text>
-  <text x="436" y="88" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">24.8%</text>
+  <text x="436" y="88" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">24.7%</text>
   <circle cx="201" cy="102" r="5" fill="#dea584"/>
   <text x="213" y="106" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="normal" fill="#c9d1d9" text-anchor="start" opacity="1">Rust</text>
-  <text x="436" y="106" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">18.5%</text>
+  <text x="436" y="106" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">18.4%</text>
   <circle cx="201" cy="120" r="5" fill="#e34c26"/>
   <text x="213" y="124" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="normal" fill="#c9d1d9" text-anchor="start" opacity="1">HTML</text>
   <text x="436" y="124" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">6.3%</text>
   <circle cx="201" cy="138" r="5" fill="#563d7c"/>
   <text x="213" y="142" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="normal" fill="#c9d1d9" text-anchor="start" opacity="1">CSS</text>
-  <text x="436" y="142" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">3.0%</text>
+  <text x="436" y="142" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">3.6%</text>
   <circle cx="201" cy="156" r="5" fill="#7287fd"/>
   <text x="213" y="160" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="normal" fill="#c9d1d9" text-anchor="start" opacity="1">PowerShell</text>
   <text x="436" y="160" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="bold" fill="#8b949e" text-anchor="end" opacity="1">1.5%</text>
